@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#080912">
+<title>Generative Flower Studio — Stage 1</title><link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+<main class="app-shell">
+<header class="topbar"><div class="brand"><div class="brand-mark">✳</div><div><strong>GENERATIVE FLOWER</strong><small>STUDIO / STAGE 01</small></div></div><span class="status"><i></i> ENGINE READY</span></header>
+<section class="workspace">
+<div class="canvas-wrap"><canvas id="scene2d" aria-label="Flower generative preview"></canvas><div id="webgl-host" aria-hidden="true"></div><div class="canvas-hud"><span id="render-mode">CANVAS 2D</span><span id="fps">-- FPS</span></div><div class="empty-state" id="empty-state"><div class="empty-symbol">✿</div><h1>Bring a flower to life.</h1><p>Atur bentuk bunga, lalu tekan <b>GENERATE</b>.</p></div></div>
+<aside class="control-panel"><div class="panel-heading"><div><span class="eyebrow">PROCEDURAL ENGINE</span><h2>Flower Lab</h2></div><span class="stage-chip">01 / 06</span></div>
+<label class="field-label" for="flower-type">Flower species</label><select id="flower-type"><option value="rose">Velvet Rose</option><option value="sunflower">Solar Sunflower</option><option value="sakura">Sakura Bloom</option><option value="peony">Cloud Peony</option></select>
+<div class="control-row"><label class="field-label" for="petals">Petal count</label><output id="petals-value">28</output></div><input id="petals" type="range" min="8" max="64" value="28">
+<div class="control-row"><label class="field-label" for="layers">Petal layers</label><output id="layers-value">4</output></div><input id="layers" type="range" min="1" max="7" value="4">
+<div class="control-row"><label class="field-label" for="spread">Bloom spread</label><output id="spread-value">1.00</output></div><input id="spread" type="range" min="0.55" max="1.5" step="0.01" value="1">
+<div class="control-row"><label class="field-label" for="detail">Detail density</label><output id="detail-value">1.0×</output></div><input id="detail" type="range" min="0.5" max="2" step="0.1" value="1">
+<label class="field-label" for="palette">Color palette</label><select id="palette"><option value="sunset">Sunset velvet</option><option value="neon">Neon garden</option><option value="pastel">Soft pastel</option><option value="gold">Golden hour</option></select>
+<div class="button-row"><button id="generate" class="primary">✦ GENERATE</button><button id="reset" class="secondary">RESET</button></div>
+<div class="hint">Stage 1 builds procedural flower geometry and a particle-ready point field. Animation timeline and export arrive in later stages.</div></aside>
+</section><footer class="footer"><span>GENERATIVE FLOWER STUDIO</span><span>ANDROID-READY · ADAPTIVE RENDERING</span></footer>
+</main><script type="module" src="./src/main.js"></script>
+</body></html>
